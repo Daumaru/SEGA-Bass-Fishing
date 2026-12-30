@@ -1,0 +1,9 @@
+# Compiled binaries and release archives
+*.asi
+*.dll
+*.so
+*.o
+*.obj
+*.zip
+*.tar.gz
+*.log
